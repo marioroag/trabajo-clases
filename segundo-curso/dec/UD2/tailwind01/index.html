@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .cta-btn-dark {
+            background:
+                linear-gradient(rgba(32, 32, 32, 0.10),
+                    rgba(32, 32, 32, 0.10)),
+                linear-gradient(#4f4f4f 0%,
+                    rgba(32, 32, 32, 0.85) 100%);
+
+            border: 1px solid #383838;
+            border-radius: 8px;
+
+            box-shadow:
+                0 0 0 1px rgba(64, 64, 64, 0.12),
+                inset 0 2px rgba(255, 255, 255, 0.24),
+                inset 0 -0.5px 2px rgba(0, 0, 0, 0.25),
+                0 2px 8px rgba(0, 0, 0, 0.03),
+                0 3px 4px rgba(0, 0, 0, 0.16);
+        }
+
+        .glass-pill {
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+
+            background: linear-gradient(rgba(255, 255, 255, 0.16) 0%,
+                    rgba(255, 255, 255, 0.08) 100%);
+
+            border: 1px solid transparent;
+            border-radius: 8px;
+
+            box-shadow:
+                inset 0 -1px rgba(0, 0, 0, 0.12),
+                inset 0 -1px 2px rgba(0, 0, 0, 0.10),
+                inset 0 1px 1px rgba(255, 255, 255, 0.24);
+        }
+
+        .button {
+            box-sizing: border-box;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            height: 41px;
+            padding: 0 20px;
+
+            color: #fbfbf8;
+            font-family: "neoris", sans-serif;
+            font-size: 15px;
+            font-weight: 460;
+            letter-spacing: 0.15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <button class="button glass-pill">Resources</button>
+    <button class="button cta-btn-dark">Run a company</button>
+</body>
+
+</html>
