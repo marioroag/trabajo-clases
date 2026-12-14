@@ -1,11 +1,9 @@
 <?php
-declare(strict_types=1);
 
+declare(strict_types=1);
 class TallerRepositorio
 {
-    public function __construct(private PDO $pdo)
-    {
-    }
+    public function __construct(private PDO $pdo) {}
 
     public function listarTalleres(): array
     {
